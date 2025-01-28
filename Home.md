@@ -1,1 +1,1 @@
-Welcome to the lathah wiki!
+### Welcome to the lathah wiki!
